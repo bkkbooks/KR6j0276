@@ -1,0 +1,45 @@
+canonical_identifier: bkk:krp/KR6j0276/v1
+canonical_location: https://kanripo.org/bkk/KR6j0276/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說十一面觀世音神呪經
+  identifiers:
+    alt_id:
+    - T20n1070
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1070.xml
+    old_id: T20n1070
+  edition:
+    short: bkk
+editions:
+- short: 元
+  label: 元
+  source_xml_id: wit1
+- short: 明
+  label: 明
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0276_000.yaml, hash: 'sha256:e1b245c7828fd74d16c13ca82c27f460efee55ada75f18b8adc5805cf54d81ed'}
+  - {seq: 1, filename: KR6j0276_001.yaml, hash: 'sha256:e8ada31b0d20f36ca6814253e5896db493a401f84e691ad93416500cd2bb0b69'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0276_001.markers.yaml, hash: 'sha256:36fbbed8a4aaaedd078e8a837a3824057529fb30e175f5bbe37c10893a6cbdc6'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0276_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4030
+  label: 佛說十一面觀世音神呪經
+  type: juan
+  level: 1
+hash: sha256:95040ea0901dd8e70ddc9dd9fa7eefc9d46d6b4f2ee02cebcec584b41549bf90
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
