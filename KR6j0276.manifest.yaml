@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0276_000.yaml, hash: 'sha256:e1b245c7828fd74d16c13ca82c27f460efee55ada75f18b8adc5805cf54d81ed'}
-  - {seq: 1, filename: KR6j0276_001.yaml, hash: 'sha256:e8ada31b0d20f36ca6814253e5896db493a401f84e691ad93416500cd2bb0b69'}
+  - {seq: 1, filename: KR6j0276_001.yaml, hash: 'sha256:9295b259f871d99b8717addc7964f4725ef853a53a96e9c6e79ca13999bd4609'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0276_001.markers.yaml, hash: 'sha256:36fbbed8a4aaaedd078e8a837a3824057529fb30e175f5bbe37c10893a6cbdc6'}
+  - {seq: 0, role: markers, filename: assets/KR6j0276_000.markers.yaml, hash: 'sha256:7165186012f3d850e52d7c4f759365615d075773a281c12dbc640fa98e46e7a5'}
+  - {seq: 1, role: markers, filename: assets/KR6j0276_001.markers.yaml, hash: 'sha256:1a88e7326c4da82157f5d2db33b5667933186f25b6ead5d7fba3311b602214bc'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,7 +40,4 @@ table_of_contents:
   label: 佛說十一面觀世音神呪經
   type: juan
   level: 1
-hash: sha256:95040ea0901dd8e70ddc9dd9fa7eefc9d46d6b4f2ee02cebcec584b41549bf90
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:248c56db58a1862ab218ece0d3c5672334b8a0b9abaaf97ae77fe08b137956ff
