@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0276/v1
 canonical_location: https://kanripo.org/bkk/KR6j0276/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說十一面觀世音神呪經
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0276_000.yaml, hash: 'sha256:e1b245c7828fd74d16c13ca82c27f460efee55ada75f18b8adc5805cf54d81ed'}
-  - {seq: 1, filename: KR6j0276_001.yaml, hash: 'sha256:9295b259f871d99b8717addc7964f4725ef853a53a96e9c6e79ca13999bd4609'}
+  - {seq: 1, filename: KR6j0276_001.yaml, hash: 'sha256:4fcb7d8dcc6ec6de1b1bba664b9d006200d21ec5ed468d63387f049c52109ee7'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0276_000.markers.yaml, hash: 'sha256:7165186012f3d850e52d7c4f759365615d075773a281c12dbc640fa98e46e7a5'}
-  - {seq: 1, role: markers, filename: assets/KR6j0276_001.markers.yaml, hash: 'sha256:1a88e7326c4da82157f5d2db33b5667933186f25b6ead5d7fba3311b602214bc'}
+  - {seq: 1, role: markers, filename: assets/KR6j0276_001.markers.yaml, hash: 'sha256:5d459e1d091f70ebbeddac14acc28f817423c746e499abd2da307d992d6de850'}
 table_of_contents:
 - ref:
     seq: 1
@@ -40,4 +40,7 @@ table_of_contents:
   label: 佛說十一面觀世音神呪經
   type: juan
   level: 1
-hash: sha256:248c56db58a1862ab218ece0d3c5672334b8a0b9abaaf97ae77fe08b137956ff
+hash: sha256:0baf0f48dbcde3227390ac4d5662b7bbce044e586bee27219ab35b8fb2c76996
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
