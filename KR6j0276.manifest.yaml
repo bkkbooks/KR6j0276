@@ -27,7 +27,7 @@ assets:
   - {seq: 0, filename: KR6j0276_000.yaml, hash: 'sha256:e1b245c7828fd74d16c13ca82c27f460efee55ada75f18b8adc5805cf54d81ed'}
   - {seq: 1, filename: KR6j0276_001.yaml, hash: 'sha256:4fcb7d8dcc6ec6de1b1bba664b9d006200d21ec5ed468d63387f049c52109ee7'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0276_000.markers.yaml, hash: 'sha256:7165186012f3d850e52d7c4f759365615d075773a281c12dbc640fa98e46e7a5'}
+  - {seq: 0, role: markers, filename: assets/KR6j0276_000.markers.yaml, hash: 'sha256:eb35c174016a8afaee4ff06212d6d60e5a7bf2f97e91331e4348c76a7ef2d63b'}
   - {seq: 1, role: markers, filename: assets/KR6j0276_001.markers.yaml, hash: 'sha256:5d459e1d091f70ebbeddac14acc28f817423c746e499abd2da307d992d6de850'}
 table_of_contents:
 - ref:
@@ -40,7 +40,7 @@ table_of_contents:
   label: 佛說十一面觀世音神呪經
   type: juan
   level: 1
-hash: sha256:0baf0f48dbcde3227390ac4d5662b7bbce044e586bee27219ab35b8fb2c76996
+hash: sha256:85003bb742e087aadb09f678de941abb336b6abee69f32ce281212c75b1342f5
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
